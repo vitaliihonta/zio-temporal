@@ -6,11 +6,19 @@
 
 # ZIO Temporal
 
+> **ZIO Temporal has a new home.** Jules Ivanic now maintains the project at
+> [guizmaii-opensource/zio-temporal](https://github.com/guizmaii-opensource/zio-temporal).
+> Get the [latest releases](https://github.com/guizmaii-opensource/zio-temporal/releases),
+> [report issues](https://github.com/guizmaii-opensource/zio-temporal/issues),
+> and read the [current documentation](https://guizmaii-opensource.github.io/zio-temporal/).
+>
+> If you're upgrading from `dev.vhonta`, switch the Maven group ID to `com.guizmaii`
+> and follow the [1.0 migration guide](https://guizmaii-opensource.github.io/zio-temporal/docs/migration-1.0).
+
 This is an integration with [Temporal workflow](https://temporal.io) based on Java SDK and ZIO.  
 It allows you to define and use workflows in a Scala way!
 
-The documentation and examples can be found on the project's website.  
-https://zio-temporal.vhonta.dev
+The [original documentation](https://zio-temporal.pages.dev/) covers the releases in this repository.
 
 ## Examples
 
